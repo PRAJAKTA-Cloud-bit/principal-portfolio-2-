@@ -2554,4 +2554,32 @@ img {
     }
 }
 
+/* PRINCIPAL PHOTO - SIZE INCREASE */
+
+.home-section .principal-photo {
+    width: 100%;
+    max-width: 380px;
+    height: 480px;
+    object-fit: contain;
+    object-position: center bottom;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Laptop */
+@media (max-width: 1024px) {
+    .home-section .principal-photo {
+        max-width: 340px;
+        height: 420px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .home-section .principal-photo {
+        max-width: 290px;
+        height: 360px;
+    }
+}
+
 
