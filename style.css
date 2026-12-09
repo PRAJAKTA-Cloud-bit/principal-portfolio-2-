@@ -2470,3 +2470,61 @@ img {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* PRINCIPAL TRANSPARENT PHOTO */
+.home-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+    min-height: 420px;
+}
+
+.principal-photo {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    max-width: 430px;
+    height: 420px;
+    object-fit: contain;
+    object-position: center bottom;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* Keep decorative background behind the photo */
+.portrait-backdrop {
+    z-index: 0;
+}
+
+.portrait-orbit {
+    z-index: 1;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .home-visual {
+        min-height: 340px;
+        width: 100%;
+    }
+
+    .principal-photo {
+        width: 100%;
+        max-width: 320px;
+        height: 340px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-visual {
+        min-height: 290px;
+    }
+
+    .principal-photo {
+        max-width: 270px;
+        height: 290px;
+    }
+}
