@@ -2471,67 +2471,23 @@ img {
     }
 }
 
-/* PRINCIPAL PHOTO — CLEAN FIX */
-/* Keep the original single-page layout */
+/* ===== FINAL PRINCIPAL PHOTO FIX ===== */
 
-.home-section .home-visual img.principal-photo {
-    display: block;
-    width: 100%;
-    max-width: 500px;
-    height: 520px;
-    object-fit: contain;
-    object-position: center bottom;
-    border-radius: 0;
-    box-shadow: none;
-    background: transparent;
-    margin: 0 auto;
-}
-
-/* Tablet */
-@media (max-width: 1024px) {
-    .home-section .home-visual img.principal-photo {
-        max-width: 440px;
-        height: 420px;
-        object-fit: contain;
-    }
-}
-
-/* Mobile */
-@media (max-width: 768px) {
-    .home-section .home-visual img.principal-photo {
-        width: 100%;
-        max-width: 390px;
-        height: 350px;
-        object-fit: contain;
-        object-position: center bottom;
-    }
-}
-
-/* Small mobile */
-@media (max-width: 480px) {
-    .home-section .home-visual img.principal-photo {
-        max-width: 320px;
-        height: 300px;
-    }
-}
-/* ===== PRINCIPAL PHOTO SIZE FIX ===== */
-
-.home-visual {
+.home-section .home-visual {
     min-width: 0;
+    min-height: 0;
     width: 100%;
-    max-width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
-    overflow: hidden;
 }
 
-.home-visual .principal-photo {
+.home-section .principal-photo {
     display: block;
     width: 100%;
-    max-width: 360px;
-    height: 420px;
+    max-width: 310px;
+    height: 390px;
     object-fit: contain;
     object-position: center bottom;
     border-radius: 0;
@@ -2540,39 +2496,62 @@ img {
     flex-shrink: 1;
 }
 
-/* ===== LAPTOP ===== */
-
+/* Laptop */
 @media (max-width: 1024px) {
-    .home-visual .principal-photo {
-        max-width: 320px;
-        height: 380px;
-    }
-}
-
-/* ===== TABLET ===== */
-
-@media (max-width: 768px) {
-    .home-visual {
-        width: 100%;
-        min-height: 0;
-        margin: 20px auto 0;
-        padding: 0;
-    }
-
-    .home-visual .principal-photo {
-        width: 100%;
+    .home-section .principal-photo {
         max-width: 280px;
-        height: 320px;
-        object-fit: contain;
+        height: 350px;
     }
 }
 
-/* ===== MOBILE ===== */
+/* Mobile */
+@media (max-width: 768px) {
+    .home-section .home-visual {
+        min-height: 0;
+        margin: 10px auto 0;
+    }
 
+    .home-section .principal-photo {
+        max-width: 260px;
+        height: 310px;
+    }
+
+    .home-section .portrait-caption {
+        left: 0;
+        bottom: 8px;
+        max-width: 90%;
+        padding: 10px 12px;
+    }
+
+    .home-section .signature-watermark {
+        right: 2%;
+        bottom: 15%;
+        font-size: 38px;
+    }
+
+    .home-section .visual-number {
+        right: 0;
+        font-size: 7px;
+    }
+}
+
+/* Small mobile */
 @media (max-width: 480px) {
-    .home-visual .principal-photo {
-        max-width: 240px;
-        height: 280px;
+    .home-section .principal-photo {
+        max-width: 225px;
+        height: 270px;
+    }
+
+    .home-section .portrait-orbit {
+        width: 240px;
+    }
+
+    .home-section .portrait-backdrop {
+        width: 80%;
+        height: 78%;
+        left: 10%;
+        top: 10%;
     }
 }
+
 
