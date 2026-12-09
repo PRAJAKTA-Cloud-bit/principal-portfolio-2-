@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -16,7 +17,6 @@
 </head>
 
 <body>
-
     <div class="reading-progress" id="readingProgress" aria-hidden="true">
         <span id="readingProgressBar"></span>
     </div>
@@ -51,7 +51,6 @@
     </header>
 
     <main>
-
         <!-- HOME -->
         <section class="home-section" id="home">
             <div class="home-background-shape shape-one"></div>
@@ -100,44 +99,77 @@
                 </div>
             </div>
 
-<!-- PRINCIPAL PHOTO -->
-<div class="home-visual reveal-right">
+            <!-- PRINCIPAL PHOTO -->
+            <div class="home-visual reveal-right">
+                <div class="portrait-orbit" aria-hidden="true"></div>
+                <div class="portrait-backdrop" aria-hidden="true"></div>
 
-    <div class="portrait-orbit" aria-hidden="true"></div>
-    <div class="portrait-backdrop" aria-hidden="true"></div>
+                <img
+                    class="principal-photo"
+                    src="images/principal.png"
+                    alt="Principal portrait"
+                    onerror="this.style.display='none';document.getElementById('photoFallback').style.display='grid';"
+                >
 
-    <img
-        class="principal-photo"
-        id="principalPhoto"
-        src="./images/principal.png"
-        alt="School Principal"
-        onerror="this.hidden = true; document.getElementById('photoFallback').hidden = false;"
-    >
+                <div class="photo-fallback" id="photoFallback" style="display:none;">
+                    <span>ADD PRINCIPAL PHOTO</span>
+                    <small>
+                        Save the portrait as
+                        <b>images/principal.png</b>
+                    </small>
+                </div>
 
-    <div class="photo-fallback" id="photoFallback" hidden>
-        <span>PRINCIPAL PHOTO</span>
-        <small>
-            Upload the principal's photo to
-            <b>images/principal.png</b>
-        </small>
-    </div>
+                <div class="signature-watermark" aria-hidden="true">
+                    Principal
+                </div>
 
-    <div class="signature-watermark" aria-hidden="true">
-        Principal
-    </div>
+                <div class="portrait-caption">
+                    <span class="caption-dot"></span>
+                    <div>
+                        <strong>LEADING WITH PURPOSE</strong>
+                        <small>Inspiring every learner to grow</small>
+                    </div>
+                </div>
 
-    <div class="portrait-caption">
-        <span class="caption-dot"></span>
-        <div>
-            <strong>LEADING WITH PURPOSE</strong>
-            <small>Inspiring every learner to grow</small>
-        </div>
-    </div>
+                <span class="visual-number">
+                    EST. IN EDUCATION • 01
+                </span>
+            </div>
 
-    <span class="visual-number">EST. IN EDUCATION • 01</span>
+            <div class="home-highlights">
+                <div class="highlight-item">
+                    <span class="highlight-icon">♧</span>
+                    <span>
+                        <strong>Academic Excellence</strong>
+                        <small>Learning that lasts</small>
+                    </span>
+                </div>
 
-</div>
+                <div class="highlight-item">
+                    <span class="highlight-icon">♙</span>
+                    <span>
+                        <strong>Guidance & Mentorship</strong>
+                        <small>Growing together</small>
+                    </span>
+                </div>
 
+                <div class="highlight-item">
+                    <span class="highlight-icon">✧</span>
+                    <span>
+                        <strong>Innovative Education</strong>
+                        <small>Building tomorrow</small>
+                    </span>
+                </div>
+
+                <div class="highlight-item">
+                    <span class="highlight-icon">♡</span>
+                    <span>
+                        <strong>Community Impact</strong>
+                        <small>Making a difference</small>
+                    </span>
+                </div>
+            </div>
+        </section>
 
         <!-- ABOUT -->
         <section class="about-section section-pad" id="about">
@@ -562,7 +594,6 @@
                 </article>
 
                 <div class="achievement-side">
-
                     <article class="achievement-item">
                         <span class="achievement-item-number">02</span>
                         <div class="achievement-item-content">
@@ -592,7 +623,6 @@
                         </div>
                         <img src="images/achievement-4.jpg" alt="Community achievement">
                     </article>
-
                 </div>
             </div>
 
@@ -669,7 +699,6 @@
                 </p>
             </div>
         </section>
-
     </main>
 
     <!-- FOOTER -->
@@ -695,7 +724,6 @@
 
     <!-- PRINT-READY PROFILE -->
     <section class="print-profile" id="printProfile" aria-label="Printable principal profile">
-
         <p class="print-kicker">PROFESSIONAL PROFILE</p>
 
         <h1 id="printName">[Principal's Full Name]</h1>
@@ -726,6 +754,6 @@
     </section>
 
     <script src="script.js"></script>
-
 </body>
+
 </html>
