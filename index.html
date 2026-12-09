@@ -6,19 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#fbf4ec">
     <title>Principal's Portfolio | Educator & Leader</title>
-    <meta name="description"
-        content="A portfolio celebrating educational leadership, student growth, and a lifelong commitment to learning.">
+    <meta name="description" content="A portfolio celebrating educational leadership, student growth, and a lifelong commitment to learning.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Allura&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Allura&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
     <div class="reading-progress" id="readingProgress" aria-hidden="true">
         <span id="readingProgressBar"></span>
     </div>
@@ -53,6 +51,7 @@
     </header>
 
     <main>
+
         <!-- HOME -->
         <section class="home-section" id="home">
             <div class="home-background-shape shape-one"></div>
@@ -101,25 +100,29 @@
                 </div>
             </div>
 
-            <!-- UPDATED DUMMY PRINCIPAL PHOTO -->
+            <!-- PRINCIPAL PHOTO -->
             <div class="home-visual reveal-right">
-                <div class="portrait-orbit"></div>
-                <div class="portrait-backdrop"></div>
+                <div class="portrait-orbit" aria-hidden="true"></div>
+                <div class="portrait-backdrop" aria-hidden="true"></div>
 
-                <img class="principal-photo"
-                    src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=85"
-                    alt="Fictional demo portrait of a school principal"
-                    onerror="this.style.display='none';document.getElementById('photoFallback').style.display='grid'">
+                <img
+                    class="principal-photo"
+                    src="images/principal.png"
+                    alt="Principal portrait"
+                    onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='grid';"
+                >
 
                 <div class="photo-fallback" id="photoFallback" style="display:none;">
                     <span>ADD PRINCIPAL PHOTO</span>
                     <small>
-                        Save the portrait as
+                        Place your transparent PNG at
                         <b>images/principal.png</b>
                     </small>
                 </div>
 
-                <div class="signature-watermark">Principal</div>
+                <div class="signature-watermark" aria-hidden="true">
+                    Principal
+                </div>
 
                 <div class="portrait-caption">
                     <span class="caption-dot"></span>
@@ -129,9 +132,7 @@
                     </div>
                 </div>
 
-                <span class="visual-number">
-                    EST. IN EDUCATION • 01
-                </span>
+                <span class="visual-number">EST. IN EDUCATION • 01</span>
             </div>
 
             <div class="home-highlights">
@@ -178,6 +179,7 @@
 
             <div class="about-heading reveal">
                 <p class="eyebrow">A LITTLE ABOUT ME</p>
+
                 <h2>
                     Leadership begins<br>
                     with <em>understanding.</em>
@@ -211,7 +213,9 @@
                 </article>
 
                 <div class="values-list reveal-right">
-                    <p class="eyebrow values-label">THE VALUES THAT GUIDE ME</p>
+                    <p class="eyebrow values-label">
+                        THE VALUES THAT GUIDE ME
+                    </p>
 
                     <button class="value-row selected" type="button" aria-expanded="true">
                         <span class="value-num">01</span>
@@ -369,7 +373,9 @@
                     <div class="journey-card">
                         <span class="journey-year">[YEAR]</span>
                         <h3>Beginning in Education</h3>
-                        <p>Building the foundation through teaching, learning, and service.</p>
+                        <p>
+                            Building the foundation through teaching, learning, and service.
+                        </p>
                     </div>
                     <span class="journey-stem"></span>
                     <span class="map-pin"><span>01</span></span>
@@ -379,7 +385,9 @@
                     <div class="journey-card">
                         <span class="journey-year">[YEAR]</span>
                         <h3>Growing as an Educator</h3>
-                        <p>Developing practice through collaboration and student-centred learning.</p>
+                        <p>
+                            Developing practice through collaboration and student-centred learning.
+                        </p>
                     </div>
                     <span class="journey-stem"></span>
                     <span class="map-pin"><span>02</span></span>
@@ -389,7 +397,9 @@
                     <div class="journey-card">
                         <span class="journey-year">[YEAR]</span>
                         <h3>Taking on Leadership</h3>
-                        <p>Helping teams turn a shared vision into meaningful progress.</p>
+                        <p>
+                            Helping teams turn a shared vision into meaningful progress.
+                        </p>
                     </div>
                     <span class="journey-stem"></span>
                     <span class="map-pin"><span>03</span></span>
@@ -399,7 +409,9 @@
                     <div class="journey-card">
                         <span class="journey-year">PRESENT</span>
                         <h3>Inspiring What Comes Next</h3>
-                        <p>Leading with purpose and creating opportunities for every learner.</p>
+                        <p>
+                            Leading with purpose and creating opportunities for every learner.
+                        </p>
                     </div>
                     <span class="journey-stem"></span>
                     <span class="map-pin"><span>04</span></span>
@@ -434,11 +446,11 @@
             </div>
 
             <div class="gallery-carousel" aria-label="Principal's photo gallery">
-                <button class="gallery-arrow gallery-prev" id="galleryPrev" type="button"
-                    aria-label="Previous image">‹</button>
+                <button class="gallery-arrow gallery-prev" id="galleryPrev" type="button" aria-label="Previous image">‹</button>
 
                 <div class="gallery-window" id="galleryWindow">
                     <div class="gallery-track" id="galleryTrack">
+
                         <article class="gallery-slide is-active">
                             <div class="gallery-photo">
                                 <img src="images/gallery-1.jpg" alt="School event moment">
@@ -528,11 +540,11 @@
                                 <span class="caption-arrow">↗</span>
                             </div>
                         </article>
+
                     </div>
                 </div>
 
-                <button class="gallery-arrow gallery-next" id="galleryNext" type="button"
-                    aria-label="Next image">›</button>
+                <button class="gallery-arrow gallery-next" id="galleryNext" type="button" aria-label="Next image">›</button>
             </div>
 
             <div class="gallery-controls">
@@ -581,6 +593,7 @@
                 </article>
 
                 <div class="achievement-side">
+
                     <article class="achievement-item">
                         <span class="achievement-item-number">02</span>
                         <div class="achievement-item-content">
@@ -610,6 +623,7 @@
                         </div>
                         <img src="images/achievement-4.jpg" alt="Community achievement">
                     </article>
+
                 </div>
             </div>
 
@@ -686,6 +700,7 @@
                 </p>
             </div>
         </section>
+
     </main>
 
     <!-- FOOTER -->
@@ -711,6 +726,7 @@
 
     <!-- PRINT-READY PROFILE -->
     <section class="print-profile" id="printProfile" aria-label="Printable principal profile">
+
         <p class="print-kicker">PROFESSIONAL PROFILE</p>
 
         <h1 id="printName">[Principal's Full Name]</h1>
@@ -741,6 +757,6 @@
     </section>
 
     <script src="script.js"></script>
-</body>
 
+</body>
 </html>
