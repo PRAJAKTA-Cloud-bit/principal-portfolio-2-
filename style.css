@@ -2514,5 +2514,65 @@ img {
         height: 300px;
     }
 }
+/* ===== PRINCIPAL PHOTO SIZE FIX ===== */
 
+.home-visual {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-visual .principal-photo {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    height: 420px;
+    object-fit: contain;
+    object-position: center bottom;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0 auto;
+    flex-shrink: 1;
+}
+
+/* ===== LAPTOP ===== */
+
+@media (max-width: 1024px) {
+    .home-visual .principal-photo {
+        max-width: 320px;
+        height: 380px;
+    }
+}
+
+/* ===== TABLET ===== */
+
+@media (max-width: 768px) {
+    .home-visual {
+        width: 100%;
+        min-height: 0;
+        margin: 20px auto 0;
+        padding: 0;
+    }
+
+    .home-visual .principal-photo {
+        width: 100%;
+        max-width: 280px;
+        height: 320px;
+        object-fit: contain;
+    }
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 480px) {
+    .home-visual .principal-photo {
+        max-width: 240px;
+        height: 280px;
+    }
+}
 
