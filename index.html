@@ -100,75 +100,44 @@
                 </div>
             </div>
 
-            <!-- PRINCIPAL PHOTO -->
-            <div class="home-visual reveal-right">
-                <div class="portrait-orbit" aria-hidden="true"></div>
-                <div class="portrait-backdrop" aria-hidden="true"></div>
+<!-- PRINCIPAL PHOTO -->
+<div class="home-visual reveal-right">
 
-                <img
-                    class="principal-photo"
-                    src="images/principal.png"
-                    alt="Principal portrait"
-                    onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='grid';"
-                >
+    <div class="portrait-orbit" aria-hidden="true"></div>
+    <div class="portrait-backdrop" aria-hidden="true"></div>
 
-                <div class="photo-fallback" id="photoFallback" style="display:none;">
-                    <span>ADD PRINCIPAL PHOTO</span>
-                    <small>
-                        Place your transparent PNG at
-                        <b>images/principal.png</b>
-                    </small>
-                </div>
+    <img
+        class="principal-photo"
+        id="principalPhoto"
+        src="./images/principal.png"
+        alt="School Principal"
+        onerror="this.hidden = true; document.getElementById('photoFallback').hidden = false;"
+    >
 
-                <div class="signature-watermark" aria-hidden="true">
-                    Principal
-                </div>
+    <div class="photo-fallback" id="photoFallback" hidden>
+        <span>PRINCIPAL PHOTO</span>
+        <small>
+            Upload the principal's photo to
+            <b>images/principal.png</b>
+        </small>
+    </div>
 
-                <div class="portrait-caption">
-                    <span class="caption-dot"></span>
-                    <div>
-                        <strong>LEADING WITH PURPOSE</strong>
-                        <small>Inspiring every learner to grow</small>
-                    </div>
-                </div>
+    <div class="signature-watermark" aria-hidden="true">
+        Principal
+    </div>
 
-                <span class="visual-number">EST. IN EDUCATION • 01</span>
-            </div>
+    <div class="portrait-caption">
+        <span class="caption-dot"></span>
+        <div>
+            <strong>LEADING WITH PURPOSE</strong>
+            <small>Inspiring every learner to grow</small>
+        </div>
+    </div>
 
-            <div class="home-highlights">
-                <div class="highlight-item">
-                    <span class="highlight-icon">♧</span>
-                    <span>
-                        <strong>Academic Excellence</strong>
-                        <small>Learning that lasts</small>
-                    </span>
-                </div>
+    <span class="visual-number">EST. IN EDUCATION • 01</span>
 
-                <div class="highlight-item">
-                    <span class="highlight-icon">♙</span>
-                    <span>
-                        <strong>Guidance & Mentorship</strong>
-                        <small>Growing together</small>
-                    </span>
-                </div>
+</div>
 
-                <div class="highlight-item">
-                    <span class="highlight-icon">✧</span>
-                    <span>
-                        <strong>Innovative Education</strong>
-                        <small>Building tomorrow</small>
-                    </span>
-                </div>
-
-                <div class="highlight-item">
-                    <span class="highlight-icon">♡</span>
-                    <span>
-                        <strong>Community Impact</strong>
-                        <small>Making a difference</small>
-                    </span>
-                </div>
-            </div>
-        </section>
 
         <!-- ABOUT -->
         <section class="about-section section-pad" id="about">
