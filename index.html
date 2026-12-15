@@ -1,128 +1,543 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Contact | The Civil Diary</title>
+    <title>The Educator's Legacy | School Principal Portfolio</title>
 
     <meta name="description"
-        content="Contact the fictional civil services officer Arjun Pratap Singh for professional enquiries and collaboration opportunities.">
+        content="Explore the professional portfolio of a school principal, including educational background, leadership journey, achievements, vision, and contributions to education.">
+
+    <meta name="theme-color" content="#fbf6ef">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Allura&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+
     <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header class="site-header">
-        <div class="container nav-wrap">
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="index.html" class="brand" aria-label="The Educator's Legacy Home">
+            <span class="brand-mark">E</span>
+            <span class="brand-text">The Educator's <strong>Legacy</strong></span>
+        </a>
 
-            <a class="brand" href="index.html">
-                <span class="brand-mark">EL</span>
-                <span>
-                    <span class="brand-name">The Civil Diary</span>
-                    <span class="brand-sub">A Journey of Public Service</span>
+        <button class="menu-toggle" id="menuToggle"
+            type="button" aria-label="Toggle navigation"
+            aria-controls="navLinks" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+            <a href="index.html" class="nav-link active">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="education.html" class="nav-link">Education</a>
+            <a href="journey.html" class="nav-link">Journey</a>
+            <a href="achievements.html" class="nav-link">Achievements</a>
+            <a href="vision.html" class="nav-link">Vision</a>
+            <a href="initiatives.html" class="nav-link">Initiatives</a>
+            <a href="gallery.html" class="nav-link">Gallery</a>
+            <a href="contact.html" class="nav-link nav-contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HOME / HERO SECTION -->
+        <section class="home-section" id="home">
+
+            <div class="home-copy reveal-left">
+
+                <p class="eyebrow">
+                    EDUCATION · LEADERSHIP · LEGACY
+                </p>
+
+                <h1>
+                    Shaping Minds.<br>
+                    <span>Inspiring Futures.</span>
+                </h1>
+
+                <p class="home-description">
+                    Every child carries the promise of tomorrow.
+                    My purpose is to nurture that promise through
+                    meaningful education, compassionate leadership,
+                    and a lifelong commitment to learning.
+                </p>
+
+                <div class="home-actions">
+                    <a href="about.html" class="btn-primary">
+                        Discover My Story
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="journey.html" class="btn-secondary">
+                        Explore My Journey
+                    </a>
+                </div>
+
+                <div class="home-signature">
+                    <span class="signature-line"></span>
+                    <p>
+                        <span class="signature-script">A commitment to education</span>
+                        <br>
+                        <span class="signature-caption">
+                            LEADING WITH PURPOSE
+                        </span>
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="home-visual reveal-right">
+
+                <div class="portrait-frame">
+
+                    <img src="images/principal.png"
+                        alt="School principal professional portrait"
+                        class="principal-photo">
+
+                </div>
+
+                <div class="portrait-label">
+                    <span class="portrait-label-number">01</span>
+                    <div>
+                        <p class="portrait-label-title">The Educator</p>
+                        <p class="portrait-label-subtitle">
+                            A journey of purpose
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portrait-decoration" aria-hidden="true">
+                    EDUCATION
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION SECTION -->
+        <section class="about-section" id="introduction">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">A LITTLE INTRODUCTION</p>
+
+                <h2>
+                    Leadership begins<br>
+                    with <span>understanding.</span>
+                </h2>
+            </div>
+
+            <div class="about-intro-grid">
+
+                <div class="about-intro-text reveal-left">
+                    <p>
+                        Education is more than academic achievement.
+                        It is about building character, encouraging
+                        curiosity, and helping every learner discover
+                        their potential.
+                    </p>
+
+                    <p>
+                        As an educational leader, I believe in creating
+                        an environment where students feel valued,
+                        teachers feel empowered, and learning becomes
+                        a meaningful part of everyday life.
+                    </p>
+
+                    <a href="about.html" class="text-link">
+                        Read My Story <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+
+                <div class="about-highlight reveal-right">
+                    <span class="highlight-quote" aria-hidden="true">“</span>
+
+                    <blockquote>
+                        The true measure of education is not only what
+                        students know, but who they become.
+                    </blockquote>
+
+                    <span class="highlight-line"></span>
+
+                    <p>AN EDUCATIONAL PHILOSOPHY</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CORE VALUES -->
+        <section class="values-section">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT GUIDES ME</p>
+                <h2>Values that shape <span>my leadership.</span></h2>
+            </div>
+
+            <div class="values-grid">
+
+                <article class="value-card reveal">
+                    <span class="value-number">01</span>
+                    <h3>Integrity</h3>
+                    <p>
+                        Building trust through honesty, fairness,
+                        and responsible decision-making.
+                    </p>
+                    <a href="about.html" aria-label="Learn about integrity">↗</a>
+                </article>
+
+                <article class="value-card reveal">
+                    <span class="value-number">02</span>
+                    <h3>Empathy</h3>
+                    <p>
+                        Understanding the needs of students,
+                        teachers, parents, and the community.
+                    </p>
+                    <a href="about.html" aria-label="Learn about empathy">↗</a>
+                </article>
+
+                <article class="value-card reveal">
+                    <span class="value-number">03</span>
+                    <h3>Innovation</h3>
+                    <p>
+                        Encouraging fresh ideas and meaningful
+                        approaches to teaching and learning.
+                    </p>
+                    <a href="initiatives.html" aria-label="Explore educational innovation">↗</a>
+                </article>
+
+                <article class="value-card reveal">
+                    <span class="value-number">04</span>
+                    <h3>Excellence</h3>
+                    <p>
+                        Creating opportunities for continuous
+                        improvement and lifelong learning.
+                    </p>
+                    <a href="vision.html" aria-label="Explore the educational vision">↗</a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAREER JOURNEY PREVIEW -->
+        <section class="journey-section" id="journey-preview">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">THE PATH SO FAR</p>
+                <h2>A journey of <span>growth and purpose.</span></h2>
+
+                <p class="section-description">
+                    Every experience offers a lesson.
+                    Every milestone creates an opportunity to do more.
+                </p>
+            </div>
+
+            <div class="journey-preview-content reveal">
+
+                <div class="journey-preview-item">
+                    <span class="journey-dot"></span>
+                    <p class="journey-step">01 / FOUNDATION</p>
+                    <h3>Learning</h3>
+                    <p>
+                        Developing the knowledge, values, and
+                        perspective needed to serve education.
+                    </p>
+                </div>
+
+                <div class="journey-preview-item">
+                    <span class="journey-dot"></span>
+                    <p class="journey-step">02 / EXPERIENCE</p>
+                    <h3>Growing</h3>
+                    <p>
+                        Learning through professional experiences,
+                        collaboration, and new responsibilities.
+                    </p>
+                </div>
+
+                <div class="journey-preview-item">
+                    <span class="journey-dot"></span>
+                    <p class="journey-step">03 / LEADERSHIP</p>
+                    <h3>Inspiring</h3>
+                    <p>
+                        Supporting educators and helping learners
+                        move towards a brighter future.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="section-center reveal">
+                <a href="journey.html" class="btn-primary">
+                    Explore Full Journey
+                    <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- VISION SECTION -->
+        <section class="vision-section" id="vision-preview">
+
+            <div class="vision-content reveal-left">
+
+                <p class="eyebrow">LOOKING AHEAD</p>
+
+                <h2>
+                    Education for a<br>
+                    <span>better tomorrow.</span>
+                </h2>
+
+                <p>
+                    My vision is to support an inclusive, inspiring,
+                    and future-ready learning environment where every
+                    student has the opportunity to grow academically,
+                    socially, and personally.
+                </p>
+
+                <a href="vision.html" class="btn-primary">
+                    Discover My Vision
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+            <div class="vision-side reveal-right">
+                <span class="vision-symbol" aria-hidden="true">✳</span>
+
+                <p class="vision-side-label">THE BELIEF</p>
+
+                <blockquote>
+                    “Great education creates possibilities that
+                    extend far beyond the classroom.”
+                </blockquote>
+
+                <span class="vision-side-bottom">
+                    LEARN · GROW · LEAD
+                </span>
+            </div>
+
+        </section>
+
+
+        <!-- ACHIEVEMENTS PREVIEW -->
+        <section class="achievement-section" id="achievements-preview">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">MILESTONES & CONTRIBUTIONS</p>
+                <h2>Progress worth <span>celebrating.</span></h2>
+
+                <p class="section-description">
+                    A meaningful career is shaped by dedication,
+                    collective effort, and the impact made on others.
+                </p>
+            </div>
+
+            <div class="achievement-preview-grid">
+
+                <article class="achievement-preview-card reveal">
+                    <span class="achievement-index">01</span>
+                    <div>
+                        <p class="achievement-category">EDUCATIONAL IMPACT</p>
+                        <h3>Student Development</h3>
+                        <p>
+                            Supporting students in their academic,
+                            personal, and social development.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="achievement-preview-card reveal">
+                    <span class="achievement-index">02</span>
+                    <div>
+                        <p class="achievement-category">LEADERSHIP</p>
+                        <h3>Teacher Empowerment</h3>
+                        <p>
+                            Encouraging teamwork, professional growth,
+                            and collaborative learning.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="achievement-preview-card reveal">
+                    <span class="achievement-index">03</span>
+                    <div>
+                        <p class="achievement-category">CONTINUOUS GROWTH</p>
+                        <h3>Academic Initiatives</h3>
+                        <p>
+                            Promoting meaningful activities and
+                            opportunities for school improvement.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="section-center reveal">
+                <a href="achievements.html" class="text-link">
+                    View Achievements <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY PREVIEW -->
+        <section class="gallery-section" id="gallery-preview">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">MOMENTS THAT MATTER</p>
+                <h2>A glimpse into <span>school life.</span></h2>
+
+                <p class="section-description">
+                    Celebrating learning, collaboration, and the
+                    experiences that bring an educational community together.
+                </p>
+            </div>
+
+            <div class="gallery-preview-grid">
+
+                <a href="gallery.html" class="gallery-preview-card reveal">
+                    <img src="images/gallery-1.jpg"
+                        alt="School event and educational activities"
+                        loading="lazy">
+                    <span class="gallery-preview-overlay">
+                        <span>01</span>
+                        <strong>School Moments</strong>
+                        <span aria-hidden="true">↗</span>
+                    </span>
+                </a>
+
+                <a href="gallery.html" class="gallery-preview-card reveal">
+                    <img src="images/gallery-2.jpg"
+                        alt="Students participating in school activities"
+                        loading="lazy">
+                    <span class="gallery-preview-overlay">
+                        <span>02</span>
+                        <strong>Student Life</strong>
+                        <span aria-hidden="true">↗</span>
+                    </span>
+                </a>
+
+                <a href="gallery.html" class="gallery-preview-card reveal">
+                    <img src="images/gallery-3.jpg"
+                        alt="Educational community gathering"
+                        loading="lazy">
+                    <span class="gallery-preview-overlay">
+                        <span>03</span>
+                        <strong>Community</strong>
+                        <span aria-hidden="true">↗</span>
+                    </span>
+                </a>
+
+            </div>
+
+            <div class="section-center reveal">
+                <a href="gallery.html" class="btn-secondary">
+                    Visit the Gallery <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT CALL TO ACTION -->
+        <section class="contact-section" id="contact-preview">
+
+            <div class="contact-preview-inner reveal">
+
+                <p class="eyebrow">LET'S CONNECT</p>
+
+                <h2>
+                    Together, we can make<br>
+                    <span>learning meaningful.</span>
+                </h2>
+
+                <p>
+                    For professional enquiries, educational
+                    collaborations, or meaningful conversations
+                    about learning and leadership.
+                </p>
+
+                <a href="contact.html" class="btn-primary">
+                    Get in Touch <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <a href="index.html" class="brand footer-brand">
+                <span class="brand-mark">E</span>
+                <span class="brand-text">
+                    The Educator's <strong>Legacy</strong>
                 </span>
             </a>
 
-            <button class="menu-toggle" type="button"
-                aria-label="Open navigation menu" aria-expanded="false">☰</button>
+            <p class="footer-description">
+                Inspiring learners. Empowering educators.
+                Building a meaningful legacy through education.
+            </p>
 
-            <nav class="nav-links">
-                <a href="index.html">Home</a>
+            <div class="footer-links">
                 <a href="about.html">About</a>
-                <a href="education.html">Education</a>
                 <a href="journey.html">Journey</a>
-                <a href="achievements.html">Achievements</a>
                 <a href="vision.html">Vision</a>
-                <a href="initiatives.html">Initiatives</a>
-                <a href="gallery.html">Gallery</a>
-                <a href="contact.html" class="active">Contact</a>
-            </nav>
+                <a href="contact.html">Contact</a>
+            </div>
 
         </div>
-    </header>
 
-    <main>
-        <section class="page-hero">
-            <div class="container">
-                <span class="eyebrow">Get in Touch</span>
+        <div class="footer-bottom">
 
-                <h1>Let's work together for a better tomorrow.</h1>
+            <p>
+                © <span id="currentYear"></span>
+                The Educator's Legacy. All rights reserved.
+            </p>
 
-                <p>Connect with Arjun Pratap Singh for public service discussions, community initiatives and professional collaborations.</p>
-            </div>
-        </section>
+            <a href="https://dypcoeiincubationcentre.com/contact.html"
+                target="_blank" rel="noopener noreferrer"
+                class="incubation-credit">
+                Designed by DYPCOEI Incubation Centre ↗
+            </a>
 
-        <section class="page-content">
-            <div class="container contact-layout">
-
-                <div class="content-panel">
-                    <h2>Contact Information</h2>
-
-                    <p>This is a fictional portfolio demonstration. All contact details below are for display purposes only.</p>
-
-                    <p><strong>Professional Role:</strong><br>IAS Officer (Demo Profile)</p>
-
-                    <p><strong>Professional Email:</strong><br>
-                        <a href="mailto:arjun.singh.demo@example.com">arjun.singh.demo@example.com</a>
-                    </p>
-
-                    <p><strong>Contact Number:</strong><br>
-                        <a href="tel:+910000000000">+91 00000 00000 (Demo)</a>
-                    </p>
-
-                    <p><strong>Location:</strong><br>Pune, Maharashtra, India (Demo Location)</p>
-                </div>
-
-                <form class="contact-form" data-demo-form>
-                    <h2>Send an Enquiry</h2>
-
-                    <div class="form-field">
-                        <label for="name">Your Name</label>
-                        <input id="name" name="name" type="text" placeholder="Enter your name" required>
-                    </div>
-
-                    <div class="form-field">
-                        <label for="email">Your Email</label>
-                        <input id="email" name="email" type="email" placeholder="Enter your email" required>
-                    </div>
-
-                    <div class="form-field">
-                        <label for="subject">Subject</label>
-                        <input id="subject" name="subject" type="text" placeholder="Enter subject" required>
-                    </div>
-
-                    <div class="form-field">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" placeholder="Write your message" required></textarea>
-                    </div>
-
-                    <button class="btn btn-primary" type="submit">Submit Enquiry ↗</button>
-
-                    <p id="form-message" role="status" aria-live="polite"></p>
-
-                    <p><small>Demo form only. It will not send an email until an email service or backend is connected.</small></p>
-                </form>
-
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container">
-            <h3>The Civil Diary</h3>
-            <p>A personal portfolio celebrating public service and leadership.</p>
-
-            <a class="ic-footer-link" href="https://dypcoeiincubationcentre.com/contact.html" target="_blank"
-                rel="noopener noreferrer">Designed by DYPCOEI Incubation Centre ↗</a>
         </div>
+
     </footer>
 
-    <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+    <!-- BACK TO TOP -->
+    <button id="backToTop" class="back-to-top"
+        type="button" aria-label="Back to top">
+        ↑
+    </button>
 
 </body>
 </html>
