@@ -3374,4 +3374,9 @@ img {
     }
 }
 
+/* Remove portrait caption box */
+.portrait-caption {
+    display: none !important;
+}
+
 
