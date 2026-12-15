@@ -2499,4 +2499,362 @@ img {
     }
 }
 
+/* =========================================
+   EDUCATION & CONTACT RESPONSIVE UPDATE
+   ========================================= */
+
+/* EDUCATION */
+.education-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+    margin-top: 38px;
+}
+
+.education-cards .education-entry {
+    min-width: 0;
+    padding: 27px;
+    background: var(--paper, #fffdf9);
+    border: 1px solid var(--line, #e5d8d1);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(78, 53, 68, 0.05);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.education-cards .education-entry:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 32px rgba(78, 53, 68, 0.10);
+    border-color: var(--rose, #ead6d4);
+}
+
+.edu-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.edu-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: var(--soft, #f4e9e2);
+    color: var(--plum, #75465c);
+    font-size: 23px;
+}
+
+.edu-year {
+    color: var(--plum, #75465c);
+    background: var(--soft, #f4e9e2);
+    border-radius: 30px;
+    padding: 8px 11px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.edu-label {
+    margin: 0 0 9px;
+    color: var(--muted, #81757b);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.education-cards .education-entry h3 {
+    margin: 0 0 12px;
+    color: var(--ink, #29242a);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(20px, 2vw, 25px);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.education-cards .education-institute {
+    margin: 0 0 14px;
+    color: var(--plum, #75465c);
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.edu-description {
+    color: var(--muted, #81757b);
+    font-size: 13px;
+    line-height: 1.85;
+    margin: 0 0 22px;
+}
+
+.edu-status {
+    display: inline-block;
+    padding: 8px 13px;
+    border: 1px solid var(--line, #e5d8d1);
+    border-radius: 30px;
+    color: var(--plum-dark, #4e3544);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.demo-note {
+    margin: 22px 0 0;
+    color: var(--muted, #81757b);
+    font-size: 11px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* CONTACT */
+.contact-modern {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: clamp(30px, 6vw, 85px);
+    align-items: center;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.contact-intro,
+.contact-card-list {
+    min-width: 0;
+}
+
+.contact-description {
+    max-width: 490px;
+    color: var(--muted, #81757b);
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 22px 0;
+}
+
+.contact-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    max-width: 470px;
+    margin-top: 30px;
+    padding: 19px;
+    background: var(--soft, #f4e9e2);
+    border-radius: 16px;
+}
+
+.contact-note-icon {
+    color: var(--plum, #75465c);
+    font-size: 22px;
+}
+
+.contact-note p {
+    margin: 0;
+    color: var(--plum-dark, #4e3544);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.contact-card-list {
+    display: grid;
+    gap: 15px;
+}
+
+.contact-info-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+    padding: 20px;
+    background: var(--paper, #fffdf9);
+    border: 1px solid var(--line, #e5d8d1);
+    border-radius: 17px;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease,
+                border-color 0.2s ease;
+}
+
+a.contact-info-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--rose, #ead6d4);
+    box-shadow: 0 10px 25px rgba(78, 53, 68, 0.08);
+}
+
+.contact-card-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background: var(--soft, #f4e9e2);
+    color: var(--plum, #75465c);
+    font-size: 23px;
+}
+
+.contact-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+    flex: 1;
+}
+
+.contact-card-text small {
+    color: var(--muted, #81757b);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.contact-card-text strong {
+    color: var(--ink, #29242a);
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.contact-card-text > span {
+    color: var(--plum, #75465c);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.contact-arrow {
+    color: var(--plum, #75465c);
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.contact-email-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 17px 22px;
+    background: var(--plum-dark, #4e3544);
+    color: #fffdf9;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.contact-email-button:hover {
+    background: var(--plum, #75465c);
+    transform: translateY(-2px);
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .education-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .contact-modern {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .education-cards .education-entry {
+        padding: 22px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .education-cards {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        margin-top: 25px;
+    }
+
+    .education-cards .education-entry {
+        padding: 22px;
+        border-radius: 17px;
+    }
+
+    .edu-card-top {
+        margin-bottom: 20px;
+    }
+
+    .contact-modern {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .contact-description {
+        font-size: 14px;
+    }
+
+    .contact-note {
+        padding: 15px;
+    }
+
+    .contact-info-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .contact-card-icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+    }
+
+    .contact-card-text strong {
+        font-size: 13px;
+    }
+
+    .contact-arrow {
+        font-size: 17px;
+    }
+
+    .section-pad {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 360px) {
+    .contact-info-card {
+        gap: 9px;
+        padding: 13px;
+    }
+
+    .contact-card-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 19px;
+    }
+
+    .edu-year {
+        font-size: 10px;
+        padding: 7px 9px;
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    .education-cards .education-entry,
+    .contact-info-card,
+    .contact-email-button {
+        transition: none;
+    }
+
+    .education-cards .education-entry:hover,
+    a.contact-info-card:hover,
+    .contact-email-button:hover {
+        transform: none;
+    }
+}
+
 
