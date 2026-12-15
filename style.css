@@ -3268,4 +3268,110 @@ img {
     }
 }
 
+/* =====================================
+   MOBILE ACHIEVEMENTS OVERLAP FIX
+   ===================================== */
+
+.achievement-layout,
+.achievement-list,
+.achievement-item {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.achievement-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+}
+
+.achievement-item {
+    display: grid !important;
+    grid-template-columns: 75px minmax(0, 1fr) !important;
+    align-items: start !important;
+    gap: 16px !important;
+    width: 100%;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line, #e5d8d1);
+}
+
+.achievement-item > span {
+    display: block;
+    position: static !important;
+    width: auto !important;
+    margin: 4px 0 0 !important;
+    font-size: 16px;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+.achievement-item > div {
+    min-width: 0;
+    width: 100%;
+}
+
+.achievement-item h3 {
+    position: static !important;
+    width: 100% !important;
+    margin: 0 0 8px !important;
+    font-size: 19px !important;
+    line-height: 1.45 !important;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+.achievement-item p {
+    position: static !important;
+    width: 100% !important;
+    margin: 0 !important;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+/* Phone screens */
+@media (max-width: 600px) {
+    .achievement-section {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .achievement-layout {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 24px;
+    }
+
+    .achievement-item {
+        grid-template-columns: 58px minmax(0, 1fr) !important;
+        gap: 12px !important;
+        padding: 20px 0;
+    }
+
+    .achievement-item > span {
+        font-size: 14px;
+    }
+
+    .achievement-item h3 {
+        font-size: 17px !important;
+    }
+
+    .achievement-item p {
+        font-size: 13px;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+    .achievement-item {
+        grid-template-columns: 48px minmax(0, 1fr) !important;
+        gap: 10px !important;
+    }
+
+    .achievement-item h3 {
+        font-size: 16px !important;
+    }
+}
+
 
